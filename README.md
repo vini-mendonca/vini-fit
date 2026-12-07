@@ -34,3 +34,8 @@ Abra `http://localhost:8000`.
 - Com Supabase configurado, os dados da conta são sincronizados na tabela `fitness_data` protegida por RLS.
 - A primeira versão pede que você informe calorias e macros manualmente; consulta automática a bases de alimentos e leitura de códigos de barras ficam para uma próxima etapa.
 - O cronômetro usa timestamps para continuar correto quando a aba fica em segundo plano. Navegadores e sistemas podem suspender timers; ao voltar, a contagem é recalculada.
+
+
+## Vini Fit — versão com fichas A/B/C
+
+A versão inclui três fichas iniciais editáveis: A (peito e tríceps), B (costas e bíceps) e C (pernas e ombros). Cada exercício já possui uma demonstração associada: alguns abrem um vídeo específico do YouTube e os demais abrem uma busca do exercício no YouTube para escolher uma demonstração atual. As fichas são um ponto de partida geral; ajuste exercícios e cargas com orientação do profissional da academia e interrompa se sentir dor.
